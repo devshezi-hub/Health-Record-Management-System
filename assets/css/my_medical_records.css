@@ -1,0 +1,12 @@
+.medicine-item {
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.medicine-item:last-child {
+    border-bottom: none;
+}
+
+.medicine-item small {
+    color: #666;
+}

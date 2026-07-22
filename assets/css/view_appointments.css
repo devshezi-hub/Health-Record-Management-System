@@ -1,0 +1,214 @@
+.page-header-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.page-header h2{
+    font-size:32px;
+    color:#1f2937;
+    margin-bottom:6px;
+}
+
+.page-header p{
+    font-size:15px;
+    color:#6b7280;
+}
+
+.appointment-count{
+    background:#fff;
+    padding:15px 20px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.count-icon{
+    width:48px;
+    height:48px;
+    background:#d1fae5;
+    color:#0f766e;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:12px;
+    font-size:18px;
+}
+
+.appointment-count span{
+    font-size:13px;
+    color:#6b7280;
+}
+
+.appointment-count h3{
+    margin-top:4px;
+    font-size:24px;
+    color:#111827;
+}
+
+.appointment-card{
+    background:#fff;
+    border-radius:16px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+.card-header{
+    padding:22px 28px;
+    border-bottom:1px solid #eee;
+}
+
+.card-title{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.card-icon{
+    width:50px;
+    height:50px;
+    background:#d1fae5;
+    color:#0f766e;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+}
+
+.card-title h3{
+    margin:0;
+    font-size:20px;
+    color:#1f2937;
+}
+
+.card-title p{
+    margin-top:4px;
+    color:#6b7280;
+    font-size:13px;
+}
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+.appointment-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.appointment-table thead{
+    background:#f9fafb;
+}
+
+.appointment-table th{
+    padding:16px;
+    text-align:left;
+    font-size:14px;
+    color:#374151;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.appointment-table td{
+    padding:16px;
+    font-size:14px;
+    color:#4b5563;
+    border-bottom:1px solid #f3f4f6;
+}
+
+.appointment-table tbody tr:hover{
+    background:#f9fafb;
+}
+
+.badge{
+    display:inline-block;
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.badge.pending{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+.badge.completed{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+.badge.cancelled{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.summary-row{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.summary-box{
+    background:#fff;
+    flex:1;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.summary-box h3{
+    margin:0;
+    font-size:28px;
+    color:#0f766e;
+}
+
+.summary-box span{
+    font-size:13px;
+    color:#6b7280;
+}
+
+.summary-box.pending h3{
+    color:#d97706;
+}
+
+.summary-box.completed h3{
+    color:#15803d;
+}
+
+.no-data{
+    text-align:center;
+    padding:35px;
+    color:#6b7280;
+    font-size:15px;
+}
+
+.search-bar{
+    padding:20px 25px;
+}
+
+.search-form{
+    display:flex;
+    gap:10px;
+}
+
+.search-form input{
+    flex:1;
+    max-width:380px;
+    padding:11px 14px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+}
+
+.search-form button{
+    background:#073B47;
+    color:#fff;
+    border:none;
+    padding:11px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}

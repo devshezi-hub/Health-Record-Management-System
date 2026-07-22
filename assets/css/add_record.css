@@ -1,0 +1,187 @@
+.page-header{
+    margin-bottom:25px;
+}
+
+.page-header h2{
+    font-size:32px;
+    color:#1f2937;
+    margin-bottom:6px;
+}
+
+.page-header p{
+    color:#6b7280;
+    font-size:15px;
+}
+
+.record-form-card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.record-header{
+    padding:24px 30px;
+    border-bottom:1px solid #ececec;
+}
+
+.record-title{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.record-icon{
+    width:55px;
+    height:55px;
+    background:#d1fae5;
+    color:#0f766e;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+}
+
+.record-title h3{
+    margin:0;
+    color:#1f2937;
+    font-size:22px;
+}
+
+.record-title p{
+    margin-top:4px;
+    color:#6b7280;
+    font-size:14px;
+}
+
+.record-body{
+    padding:30px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:22px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group.full{
+    grid-column:1 / -1;
+}
+
+.form-group label{
+    margin-bottom:8px;
+    font-size:14px;
+    font-weight:600;
+    color:#374151;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:14px;
+    outline:none;
+    transition:.3s;
+    box-sizing:border-box;
+    background:#fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#0f766e;
+    box-shadow:0 0 0 3px rgba(15,118,110,.12);
+}
+
+.form-group textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+/* Search Box */
+
+.patient-search-form{
+    display:flex;
+    align-items:center;
+    width:100%;
+    gap:10px;
+}
+
+.patient-search-form input{
+    flex:1;
+    height:46px;
+    padding:0 15px;
+}
+
+.patient-search-form button{
+    width:48px;
+    height:46px;
+    border:none;
+    border-radius:10px;
+    background:#0f766e;
+    color:#fff;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s;
+}
+
+.patient-search-form button:hover{
+    background:#0b5f59;
+}
+
+/* Button */
+
+.form-actions{
+    display:flex;
+    justify-content:flex-end;
+    padding:25px 30px;
+    border-top:1px solid #ececec;
+}
+
+.save-btn{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#0f766e;
+    color:#fff;
+    border:none;
+    padding:13px 30px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.save-btn:hover{
+    background:#0b5f59;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .patient-search-form{
+        flex-direction:row;
+    }
+
+    .form-actions{
+        justify-content:center;
+    }
+
+}
